@@ -6,9 +6,7 @@ A quiet late-night workspace sits inside detailed cutaway architecture, featurin
 
 The artwork is generated programmatically on a **1440 × 900 canvas**.
 
-**Created by:** goblin.files  
-**Creator handle:** akshaycyber006  
-**Copyright:** © 2026 goblin.files | akshaycyber006
+**Created by:** akshaycyber006 
 
 ## Preview
 
@@ -41,9 +39,6 @@ This project uses or adapts the following third-party components:
 
 Third-party components remain subject to their respective licenses and copyright notices. This project's custom usage license does not replace or override those licenses.
 
-## Copyright & Usage
-
-© 2026 **goblin.files | akshaycyber006**. All rights reserved.
 
 The original artwork, project-specific source code, visual design, and implementation are protected by copyright.
 
