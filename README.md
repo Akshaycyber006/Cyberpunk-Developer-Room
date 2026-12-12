@@ -40,8 +40,4 @@ This project uses or adapts the following third-party components:
 Third-party components remain subject to their respective licenses and copyright notices. This project's custom usage license does not replace or override those licenses.
 
 
-The original artwork, project-specific source code, visual design, and implementation are protected by copyright.
-
-This project is distributed under the **GOBLIN.FILES — CUSTOM USAGE LICENSE**. It is source-available for personal viewing and learning only, not open-source software.
-
 See [LICENSE](LICENSE) for the complete usage terms.
