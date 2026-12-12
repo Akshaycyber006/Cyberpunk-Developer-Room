@@ -1,89 +1,45 @@
-AKSHAYCYBER006 — CUSTOM USAGE LICENSE 
+AKSHAYCYBER006 — MIT ATTRIBUTION LICENSE
  
 Copyright (c) 2026 Akshaycyber006
-All rights reserved.
  
-This license applies only to original material owned by Akshaycyber006 and included in the specific project or repository where this
-license is published (the "Work"). It does not apply to third-party materials,
-independently licensed projects, or contributions owned by other parties.
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
  
-The Work is source-available for personal viewing and learning. It is NOT
-open-source software. All rights not expressly granted below are reserved by
-the copyright owner.
+1. Copyright Notice: The above copyright notice and this permission notice
+   shall be included in all copies or substantial portions of the Software.
  
+2. Attribution: When publicly redistributing, publishing, or showcasing the
+   Software or substantial portions of it, the original creator must be
+   credited as:
  
-1. OFFICIAL SOURCE
+       Created by Akshaycyber006
  
-The owner's official publishing account for the Work is:
-https://github.com/akshaycyber006
+   Where reasonably possible, attribution should include a link to the
+   original source:
  
-Copies hosted elsewhere are not published, endorsed, or supported by the owner.
+       https://github.com/akshaycyber006
  
+3. Modifications: Modified versions may be distributed, provided that
+   modifications are not misrepresented as the original unmodified work of
+   Akshaycyber006.
  
-2. PERMITTED USE
+4. Third-Party Material: This license covers only original material created by
+   the copyright holder. Third-party components (such as libraries, shader
+   functions, fonts, or images) remain under their own licenses and notices,
+   which must be preserved. This license does not grant rights to them.
  
-Subject to this license, you may, for personal and non-commercial purposes:
+5. Attribution Compliance: Failure to comply with the attribution
+   requirements constitutes a breach of this license. The copyright holder
+   reserves the right to pursue remedies available under applicable law.
  
-  - Download and run the Work locally.
-  - Read the source code to learn from it.
-  - Experiment with it privately on your own device.
- 
- 
-3. RESTRICTIONS
- 
-Except as permitted by GitHub's Terms of Service for public repositories
-(such as viewing and forking within GitHub), and except as required by
-applicable law, you may not, without prior written permission from the owner:
- 
-  - Publish, post, upload, stream or share the Work, its artwork, screenshots,
-    recordings, or substantial portions of its code on social media, portfolio
-    sites, code-sharing sites, forums, or other public platforms.
-  - Redistribute, sell, sublicense, or commercially exploit the Work.
-  - Claim the Work, its design, source code, or implementation as your own, or
-    present it (original or modified) as your portfolio or achievement.
-  - Remove, alter, or misrepresent the ownership notice or metadata.
- 
-Rights that GitHub's Terms of Service grant to other GitHub users are not
-expanded or reduced by this license, and nothing here grants rights beyond them.
- 
- 
-4. ATTRIBUTION
- 
-The following ownership notice must remain intact in every permitted copy:
- 
-  (c) 2026 Akshaycyber006
- 
- 
-5. THIRD-PARTY MATERIAL
- 
-Third-party components, libraries, fonts, images, and other materials are
-excluded from this license and remain subject to their respective copyright
-notices and license terms. Nothing in this license grants rights to third-party
-material beyond those terms. Users must comply with the applicable third-party
-licenses when using or distributing those components. The owner does not claim
-ownership of such material.
- 
- 
-6. TERMINATION
- 
-Your permission under this license terminates upon your material breach of it,
-subject to applicable law and any legally required notice or cure period. After
-termination you must stop using the Work and delete your copies, except where
-law requires otherwise. Unauthorized use may result in action under applicable
-copyright laws.
- 
- 
-7. NO WARRANTY AND LIMITATION OF LIABILITY
- 
-THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
-INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
-NON-INFRINGEMENT. TO THE FULLEST EXTENT PERMITTED BY LAW, THE OWNER SHALL NOT
-BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE WORK OR
-ITS USE. NOTHING IN THIS LICENSE EXCLUDES OR LIMITS LIABILITY THAT CANNOT
-LEGALLY BE EXCLUDED OR LIMITED.
- 
- 
-8. CONTACT
- 
-Permission requests: contact the owner through the GitHub profile above.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
  
